@@ -1,0 +1,14 @@
+{
+    "adb_path": "C:\\POS\\platform-tools\\adb.exe",
+    "excel_file": "C:\\POS\\Products.xlsx",
+    "sheet_name": "الورقة1",
+    "sales_sheet_name": "Sales",
+    "sumatra_path": "C:\\POS\\SumatraPDF\\SumatraPDF.exe",
+    "arabic_font": "C:\\Windows\\Fonts\\arial.ttf",
+    "low_stock_threshold": 5,
+    "max_backups": 14,
+    "scan_poll_interval_ms": 500,
+    "scanner_package_contents_id": "com.gamma.scan:id/contents_text_view",
+    "scanner_package_time_id": "com.gamma.scan:id/time_text_view",
+    "logo_path": ""
+}

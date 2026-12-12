@@ -1,0 +1,7 @@
+# Runtime dependencies.
+# pywin32 is only used on Windows, for printing to the default printer.
+openpyxl>=3.1.0
+reportlab>=4.0.0
+arabic-reshaper>=3.0.0
+python-bidi>=0.4.2
+pywin32>=306; sys_platform == "win32"

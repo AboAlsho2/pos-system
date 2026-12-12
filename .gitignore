@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Local data and secrets: never commit the real workbook, receipts,
+# backups or the config that points at them.
+pos_config.json
+*.xlsx
+*.xlsm
+!Products.example.xlsx
+*.pdf
+Receipts/
+Backups/
+*.log
+
+# Debug dump written when the phone UI XML cannot be parsed
+window_debug.xml
+
+# Locally installed tools
+platform-tools/
+SumatraPDF/
